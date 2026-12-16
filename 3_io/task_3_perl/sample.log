@@ -1,0 +1,6 @@
+2026-11-01 10:00:00 INFO api started
+2026-11-01 10:01:00 WARN api slow
+2026-11-01 10:02:00 ERROR db timeout
+2026-11-01 10:03:00 ERROR db unavailable
+2026-11-01 10:04:00 INFO api recovered
+broken line

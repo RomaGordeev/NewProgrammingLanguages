@@ -1,0 +1,3 @@
+add Ann Lee|+300
+find ann
+quit
